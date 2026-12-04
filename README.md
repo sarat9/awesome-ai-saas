@@ -101,6 +101,7 @@
 - [invideo.io](https://invideo.io/): InVideo simplifies video creation with ready-made templates that you can quickly customize even if you’ve never done it before.
 - [move.ai](https://www.move.ai/) - Helps convert normal videos to 3D and  bring motion into digital worlds at a limitless scale
 - [Wav2Lip](https://github.com/Rudrabha/Wav2Lip) - Accurately Lip-syncing Videos to the given Audio
+- [Yovid](https://yovid.ai/): AI video generator for text-to-video, image-to-video and video-to-video, with Seedance, Kling, Veo, Hailuo and Wan models on one credit balance. First clip works without sign-up.
 
 
 ## Video Person Character
