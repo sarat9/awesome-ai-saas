@@ -101,6 +101,7 @@
 - [invideo.io](https://invideo.io/): InVideo simplifies video creation with ready-made templates that you can quickly customize even if you’ve never done it before.
 - [move.ai](https://www.move.ai/) - Helps convert normal videos to 3D and  bring motion into digital worlds at a limitless scale
 - [Wav2Lip](https://github.com/Rudrabha/Wav2Lip) - Accurately Lip-syncing Videos to the given Audio
+- [Vidmoat](https://www.vidmoat.com/): Hosted AI video editor. Edit by chatting with an AI agent on a real multi-track timeline, or edit by hand, then render MP4s. Also has a remote MCP server and REST API for agents. Free plan; paid plans from $19/mo.
 
 
 ## Video Person Character
