@@ -177,6 +177,7 @@
 - [Conversai](https://conversai.co/) - AI chat assistant that helps you respond to anything with just one click across any social media platform.
 - [Hellomatik](https://hellomatik.com) - AI agents that prepare a company's decisions from one blueprint of its data, procedures and formulas, for an approver to accept, amend or reject.
 - [Hermes](https://buildwithhermes.com/) - White label AI voice agent platform for agencies. Deploy phone agents under your own brand with built in CRM, outbound campaign orchestration, and per minute usage billing. Plans from $149/mo with 300 included minutes.
+- [ReMynd](https://remyndai.com/): macOS app that gives your computer local photographic memory for you and your AI agents, with local audio transcription and MCP support.
 
 ## Excel and Sheets
 - [Sheetplus.ai](https://sheetplus.ai/) - Write Google Sheets & Excel formulas 10x faster with AI
