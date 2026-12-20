@@ -74,6 +74,7 @@
 ## Image 3D Models
 - [Anything World](https://app.anything.world/animation-rigging) - Animate 3D Models with AI. Upload 3D model and let AI enhance, create skeleton for it and build naimations for you.
 - [Luma Labs](https://lumalabs.ai/) - Create and search for 3D models for use on websites.
+- [to3dmodel](https://to3dmodel.com/) - Generate a 3D mesh from a reference image in the browser with GLB and STL export.
 
 ## Ask Anything
 - [ChatGPT (openapi)](https://chat.openai.com/chat) - An AI chatbot that can answer anything, do text generation, solve math problems, and code. It offers conversation capabilities.
