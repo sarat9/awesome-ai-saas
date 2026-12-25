@@ -70,6 +70,7 @@
 
 ## NLP and models
 - [Hugging Face](https://huggingface.co/) - An AI library for natural language processing.
+- [MartLLM](https://martllm.com) - One OpenAI- and Anthropic-compatible API and key for 1,400+ chat, image, video, speech and music models from many sellers, with the price per call shown for each model before you run it. Pay per call; no free tier.
 
 ## Image 3D Models
 - [Anything World](https://app.anything.world/animation-rigging) - Animate 3D Models with AI. Upload 3D model and let AI enhance, create skeleton for it and build naimations for you.
