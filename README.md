@@ -101,6 +101,7 @@
 - [invideo.io](https://invideo.io/): InVideo simplifies video creation with ready-made templates that you can quickly customize even if you’ve never done it before.
 - [move.ai](https://www.move.ai/) - Helps convert normal videos to 3D and  bring motion into digital worlds at a limitless scale
 - [Wav2Lip](https://github.com/Rudrabha/Wav2Lip) - Accurately Lip-syncing Videos to the given Audio
+- [VidTidy 净影](https://vidtidy.cn/tools/subtitle-remover): Freemium AI subtitle removal for your own/authorized videos — box the burned-in subtitle area, AI inpaints the background per frame; 50 free credits on signup, then 60 credits/min, failed jobs refunded ([pricing](https://vidtidy.cn/pricing), [API](https://api.vidtidy.cn)).
 
 
 ## Video Person Character
