@@ -101,6 +101,7 @@
 - [invideo.io](https://invideo.io/): InVideo simplifies video creation with ready-made templates that you can quickly customize even if you’ve never done it before.
 - [move.ai](https://www.move.ai/) - Helps convert normal videos to 3D and  bring motion into digital worlds at a limitless scale
 - [Wav2Lip](https://github.com/Rudrabha/Wav2Lip) - Accurately Lip-syncing Videos to the given Audio
+- [VidTidy 净影](https://vidtidy.cn/tools/subtitle-remover): Freemium AI subtitle removal for your own/authorized videos — box the burned-in subtitle area, AI inpaints the background per frame; 50 free credits on signup, then 60 credits/min, failed jobs refunded ([pricing](https://vidtidy.cn/pricing), [API](https://api.vidtidy.cn)).
 
 
 ## Video Person Character
@@ -155,6 +156,7 @@
 - [Dall-E](https://openai.com/dall-e/): An AI program that creates images from textual descriptions.
 - [GitHub Copilot](https://copilot.github.com/): An AI-powered code completion tool that helps developers write better code.
 - [FutureTools](https://www.futuretools.io/): A collection of AI-powered tools for developers, including code generation, image recognition, and more.
+- [TokenFind AI算力站](https://tokenfind.cn): Chinese directory comparing LLM API free tiers and prices across providers; prices per official sites, no resale/top-up service.
 
 ## Git
 - [Gitfluence](https://www.gitfluence.com/) - Find the Git Command You Need Now!
